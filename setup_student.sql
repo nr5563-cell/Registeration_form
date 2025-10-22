@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS studentdb;
+USE studentdb;
+
+CREATE TABLE IF NOT EXISTS students (
+  reg_no VARCHAR(50) PRIMARY KEY,
+  name VARCHAR(200) NOT NULL,
+  department VARCHAR(100),
+  email VARCHAR(200)
+);
